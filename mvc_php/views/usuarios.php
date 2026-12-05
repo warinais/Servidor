@@ -1,25 +1,25 @@
-<!DOCTYPE html>
-<html lang="es">
+<h1>Usuarios</h1>
 
-<head>
-    <meta charset="UTF-8">
-    <title>Lista de Usuarios</title>
-</head>
-<body>
-    <h1>Lista de Usuarios</h1>
-    <table border="1" cellpadding="10">
+<table border="1" cellpadding="10" cellspacing="0">
+
+    <thead>
         <tr>
-            <th>id</th>
+            <th>ID</th>
             <th>Nombre</th>
             <th>Teléfono</th>
         </tr>
-        <?php foreach ($usuarios as $usuario): ?>
-        <tr>
-            <td><?= htmlspecialchars($usuario['id']) ?></td>
-            <td><?= htmlspecialchars($usuario['nombre']) ?></td>
-            <td><?= htmlspecialchars($usuario['telf']) ?></td>
-        </tr>
+    </thead>
+
+    <tbody>
+        <?php foreach ($usuarios as $u): ?>
+
+            <tr>
+                <td><?= htmlspecialchars($u['id']) ?></td>
+                <td><?= htmlspecialchars($u['nombre']) ?></td>
+                <td><?= htmlspecialchars($u['telf']) ?></td>
+            </tr>
+
         <?php endforeach; ?>
-    </table>
-</body>
-</html>
+    </tbody>
+
+</table>

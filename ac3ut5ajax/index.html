@@ -29,10 +29,10 @@
             })
             .then(response => response.text())
             .then(data => {
-                document.getElementById('respuesta').innerText = data;
+                document.getElementById('respuesta').innerHTML = data;
             })
             .catch(error => {
-                document.getElementById('respuesta').innerText = 'Ocurrió un error al procesar la solicitud.';
+                document.getElementById('respuesta').innerHTML = 'Ocurrió un error al procesar la solicitud.';
             });
         });
     </script>

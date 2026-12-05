@@ -1,6 +1,5 @@
 <?php
-require_once __DIR__.'/controllers/UsuarioControlador.php';
 
-$controlador = new UsuarioControlador();
-$controlador->obtenerUsuarios();
-?>
+require_once __DIR__ . '/controllers/UsuarioController.php';
+
+(new UsuarioController())->index();
